@@ -164,7 +164,7 @@ Possible extensions of this project include:
 
 ## Author
 
-**Rishabh Singh**
+**Ramnesh Singh**
 
 M.Sc. Statistics
 University of Lucknow
